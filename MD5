@@ -1,17 +1,17 @@
-286e8c3a78afed579b9d5bc3addec67b *DESCRIPTION
+1dda5d6ed71c949597308b43a9730e05 *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 7bb47828c2425945593ad7f39d3acf2c *NAMESPACE
-a77080f734294aedbef7d3739e0731fc *NEWS.md
+c6e984fe502fb7f3d149d83d46467ea4 *NEWS.md
 1cc869add9f36c3d9b47e599c57c66c2 *R/cache.R
 cacee09ed8062124c349aebb07759040 *R/epc.R
-901e6599e55285a116e10ade492c38af *R/hpi.R
+e1b591e1f940f29ab5a68b01730897f6 *R/hpi.R
 c14424f5d080022bf2af426e83a8a0be *R/pipr.R
 ca6e809d4d039ee241666f41d4b610ae *R/planning.R
 2ce2a89596034e2ea57ee79bc69caf8f *R/ppd.R
 e6f73e7b13ad5aaf3213d8a624914ffa *R/regions.R
 89ce921e1e982b3311113cd8cbfb096f *R/sparql.R
 e5434078fbdcad8487da05cb03054945 *R/ukhousing-package.R
-43e84312a8f3af1ac21f444f9e0114fe *R/utils.R
+d22cc8c3e158da6156ee5dd83077ee7d *R/utils.R
 c48c75d2259b0927d0b68a1d3f821eba *man/ukh_cache_info.Rd
 405d04605a602d8ff40ef30bed8bb117 *man/ukh_clear_cache.Rd
 da1f243c7c6d3225a1dfb7fcf09ce69a *man/ukh_hpi.Rd
@@ -34,7 +34,7 @@ ac3a184505768d9b575d538dfa3d278c *tests/testthat.R
 6fec2a05b7d803441309ff7914db22e3 *tests/testthat/setup.R
 647b8c0f7a5bc98f3e60e6c5fd8e540d *tests/testthat/test-cache.R
 60d408a84bb68b97784f95b00ca0f51e *tests/testthat/test-epc.R
-3920c716b5e63d70e8c34423a0affcb9 *tests/testthat/test-hpi.R
+1966ac82ca0ee25c18c4a055836edfcd *tests/testthat/test-hpi.R
 c06a771d526919496465c512e386100a *tests/testthat/test-pipr.R
 b0a5dd16ac938200d8f117097293fdec *tests/testthat/test-planning.R
 94fea596e8ab3607ccdc191e7595e814 *tests/testthat/test-ppd-extensions.R
@@ -42,4 +42,4 @@ b0a5dd16ac938200d8f117097293fdec *tests/testthat/test-planning.R
 c94acdd70a89d033438cd734af67a460 *tests/testthat/test-regions.R
 0464b373aa2320285c38e8037fdd1176 *tests/testthat/test-sparql.R
 dd73e53b5b2be6fecbc96eb5d31ffd18 *tests/testthat/test-transactions.R
-ed92e000bacb33dfcbf42d9750c562bc *tests/testthat/test-utils.R
+0042f6afe2841a993f7b07e71f8ab387 *tests/testthat/test-utils.R
